@@ -1,0 +1,10 @@
+# Raw Yelp data & images
+*.json
+photos/
+*.csv
+*.parquet
+
+# System & editor files
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
